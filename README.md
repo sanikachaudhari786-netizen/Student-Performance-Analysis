@@ -56,5 +56,9 @@ Student Performance Analysis is a data analytics project that explores student a
 This project demonstrates the use of Python and Power BI to clean, analyze, and visualize student data. It provides insights into academic performance and helps identify patterns that may be useful for understanding student outcomes.
 
 ---
+
+## Power BI Dashboard Preview
+
+![Student Performance Dashboard](student_dashboard.png)
 **Project Type:** Data Analytics  
 **Level:** Beginner  
